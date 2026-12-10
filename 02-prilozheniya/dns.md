@@ -33,8 +33,8 @@ TTL DNS ограничивает срок хранения записи и не 
 
 ## Связанные темы
 
-- doh — защищает канал клиент—резолвер через HTTPS
-- dnssec — проверяет подлинность DNS-данных
+- [DNS over HTTPS](../03-bezopasnost/doh.md) — защищает канал клиент—резолвер через HTTPS
+- [DNSSEC](../03-bezopasnost/dnssec.md) — проверяет подлинность DNS-данных
 - [DHCP](../02-prilozheniya/dhcp.md) — может сообщать клиенту адрес DNS-резолвера
 - [SMTP](../02-prilozheniya/smtp.md) — ищет MX для доставки письма
 - [HTTP](../02-prilozheniya/http.md) — использует найденный адрес веб-сервера

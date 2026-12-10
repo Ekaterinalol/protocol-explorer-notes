@@ -35,7 +35,7 @@ HTTP описывает запрос ресурса клиентом и отве
 
 - [DNS](../02-prilozheniya/dns.md) — находит IP по доменному имени
 - [TCP](../01-osnovy/tcp.md) — доставляет байты запроса и ответа
-- https — помещает HTTP в защищённый канал
+- [HTTPS](../03-bezopasnost/https.md) — помещает HTTP в защищённый канал
 - [QUIC / HTTP/3](../01-osnovy/quic.md) — служит транспортом HTTP/3
 - [WebSocket](../02-prilozheniya/websocket.md) — может начинаться переключением с HTTP
 

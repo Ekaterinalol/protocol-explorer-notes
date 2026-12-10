@@ -35,7 +35,7 @@ WebSocket поддерживает длительное двустороннее
 ## Связанные темы
 
 - [HTTP](../02-prilozheniya/http.md) — инициирует Upgrade в примере HTTP/1.1
-- tls — защищает wss
+- [TLS/SSL](../03-bezopasnost/tls.md) — защищает wss
 - [TCP](../01-osnovy/tcp.md) — поддерживает длительное соединение
 - [WebRTC](../02-prilozheniya/webrtc.md) — может использовать WebSocket для сигнализации
 
