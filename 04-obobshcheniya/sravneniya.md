@@ -74,4 +74,4 @@
 
 FTPS и SFTP упомянуты на сайте как альтернативы в уроке FTP; отдельных уроков для них нет.
 
-Источник: сравнительная систематизация уроков [Protocol Explorer](https://protocol-explorer-alpha.vercel.app/), 10.12.2026. Подробные параметры и ограничения приведены в соответствующих заметках.
+Источник: [Protocol Explorer](https://protocol-explorer-alpha.vercel.app/), 10.12.2026.
